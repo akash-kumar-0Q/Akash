@@ -1,114 +1,173 @@
-# Hey, I'm Akash Kumar 👋
+<!-- HERO SECTION -->
 
-### 🎓 Final-Year B.E. Computer Engineering Student | AI & Machine Learning Enthusiast
+<div align="center">
 
-I'm a final-year engineering student passionate about exploring technology, building practical software, and understanding how intelligent systems work.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=100&section=header&text=&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=%20%20%20&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
 
-I enjoy experimenting with new technologies, solving problems, and turning ideas into working projects.
+# Hey, I'm Akash 👋
+
+### Final-Year Computer Engineering Student
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Experimenting+with+Language+Models;Building+Things+and+Learning+Along+the+Way;Always+Curious%2C+Always+Creating" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/akash-kumar-0Q)
+![Profile Views](https://komarev.com/ghpvc/?username=akash-kumar-0Q&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 🧑‍🚀 A Little About Me
 
-- 🎓 Final-Year B.E. Computer Engineering Student at SLIET
-- 🧠 Exploring Artificial Intelligence and Machine Learning
-- 💻 Practising Data Structures & Algorithms
-- 🔬 Experimenting with GPT-style language models
-- 🛠️ Building practical projects and learning through hands-on experience
-- 🎯 Focused on improving my programming and engineering skills
+I'm a final-year B.E. Computer Engineering student at **SLIET**, interested in understanding how technology works and exploring what can be built with it.
+
+I enjoy experimenting, solving problems, and occasionally breaking things before figuring out how to fix them.
+
+- 🧠 Exploring AI, Machine Learning and Language Models.
+- 💻 Practising Data Structures & Algorithms.
+- 🔬 Experimenting with GPT-style architectures.
+- 🛠️ Building practical software projects.
+- 🌱 Constantly learning something new.
 
 ---
 
-## 🔭 Featured Projects
+## 🚀 Things I'm Building
 
-### 🧠 [MILO](https://github.com/akash-kumar-0Q/MILO)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An experimental GPT-style language model built from scratch using PyTorch, exploring tokenization, Transformer architecture, and language model training.
+### 🧠 MILO
 
-**Technologies:** Python · PyTorch
+**Beyond Shakespeare. Towards Everyday AI.**
+
+An experimental language-model project exploring how an existing Shakespeare-focused GPT implementation can be adapted towards broader language generation and everyday AI assistance.
+
+**Focus areas:**
+- Transformer architecture
+- Model adaptation
+- Language generation
+- Small language models
+
+`Python` `PyTorch`
+
+[Explore MILO →](https://github.com/akash-kumar-0Q/MILO)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🌾 AgriAssist
 
-An AI-powered agricultural decision support platform designed to help farmers with crop diagnostics, weather intelligence, market insights, and smart farming tools.
+**Technology with a purpose.**
 
-**Technologies:** React · TypeScript · Firebase · Google Gemini AI
+An AI-powered agricultural decision-support platform designed to bring farming information and intelligent assistance together.
+
+**Features:**
+- Crop and disease assistance
+- Weather intelligence
+- Market insights
+- AI farming assistant
+- Equipment marketplace
+
+`React` `TypeScript` `Firebase` `Gemini AI`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 🌱 Crop Recommendation System
 
-A machine learning-based system that recommends suitable crops using agricultural and environmental parameters.
+A machine learning project that recommends suitable crops based on agricultural and environmental parameters.
 
-**Technologies:** Python · Flask · Scikit-learn · Pandas · NumPy
+`Python` `Flask` `Scikit-learn` `Pandas` `NumPy`
 
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,cs" />
-</p>
-
-### 🤖 AI / Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow" />
-</p>
-
-- NumPy
-- Pandas
-- Hugging Face Transformers
-
-### 🌐 Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity,linux" />
-</p>
-
-### 🔧 Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,unity,linux" />
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## ⚡ My Tech Universe
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akash-kumar-0Q&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash-kumar-0Q&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=cpp,python,cs&theme=dark" />
+
+<br/><br/>
+
+**AI & MACHINE LEARNING**
+
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&theme=dark" />
+
+<br/><br/>
+
+**DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+
+<br/><br/>
+
+**TOOLS & ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,unity,linux&theme=dark" />
+
+<br/><br/>
+
+**ALSO EXPLORING**
+
+`NumPy` &nbsp; `Pandas` &nbsp; `Hugging Face Transformers`
+
+</div>
 
 ---
 
-## 🎯 Current Goals
+## 📊 GitHub Analytics
 
-- Strengthen my Data Structures & Algorithms skills.
-- Build and experiment with AI/ML models.
-- Understand Transformer architectures and language models.
-- Develop practical projects that solve real-world problems.
-- Prepare for software engineering opportunities.
-- Keep learning and improving through consistent practice.
+<div align="center">
 
----
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akash-kumar-0Q&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
 
-## 📫 Connect With Me
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash-kumar-0Q&layout=compact&theme=github_dark&hide_border=true" />
 
-<p>
-  <a href="https://github.com/akash-kumar-0Q">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<br/><br/>
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=akash-kumar-0Q&theme=github-dark-blue&hide_border=true" />
+
+</div>
 
 ---
 
-<p align="center">
-  <i>Always learning. Always building. Always improving.</i> 🚀
-</p>
+## 🎯 Current Mission
+
+| Goal | Status |
+|---|---|
+| Improve DSA and problem-solving | 🟢 In progress |
+| Explore language models | 🟢 In progress |
+| Improve MILO | 🟡 Experimenting |
+| Build practical AI projects | 🟢 In progress |
+| Become a better engineer | ♾️ Ongoing |
+
+---
+
+## 🌐 Find Me
+
+<div align="center">
+
+<a href="https://github.com/akash-kumar-0Q">
+<img src="https://img.shields.io/badge/GitHub-Visit%20My%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**Thanks for visiting my corner of GitHub!**
+
+*Stay curious. Keep experimenting. Build something interesting.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0D1117&height=100&section=footer" width="100%" />
+
+</div>
